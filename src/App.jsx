@@ -2,8 +2,8 @@ import { useState, useEffect, useMemo } from 'react'
 import './App.css'
 import { Routes, Route } from "react-router";
 import Layout from './components/Layout';
-import Posts from './pages/posts';
-import Home from './pages/home';
+import Posts from './pages/Posts';
+import Home from './pages/Home';
 import PostDetail from './pages/PostDetail';
 import NotFound from './pages/NotFound';
 import PostNew from './pages/PostNew';
