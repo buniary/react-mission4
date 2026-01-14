@@ -31,7 +31,7 @@ export default function PostDetail({ posts, onDelete }) {
       <h2>{blog.title}</h2>
       <span>{blog.createdAt}</span>
       <p>{blog.content}</p>
-      <Link to={`/posts/${blog.id}/edit`} style={{ marginRight: '12px' }}>수정하기</Link>
+      <Link to={`/posts/${id}/edit`} style={{ marginRight: '12px' }}>수정하기</Link>
       <button onClick={handleDelete}>삭제</button>
     </>
   )
