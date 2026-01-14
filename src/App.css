@@ -1,0 +1,9 @@
+body {
+  padding: 20px;
+}
+
+form input,
+form textarea {
+  box-sizing: border-box;
+  padding: 4px;
+}
